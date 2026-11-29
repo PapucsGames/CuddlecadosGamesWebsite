@@ -11,14 +11,14 @@ body {
     max-width: 100%;
     padding: 0 10px; /* kis oldalsó margó mobilon */
     background: linear-gradient(to bottom, #678166, #3a5038);
-    background-image: url(photos/background.png);
+    background-image: url(photos/store_page_background.png);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
     background-attachment: fixed;
 
-    color: #836641;
-    text-shadow: 1px 1px 2px rgb(163, 141, 109);
+    color: #FFF4E3;
+    text-shadow: 1px 1px 2px #2D6082;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -33,7 +33,7 @@ body {
     width: 100%;
     height: 120vh; /* van "tartalék" lefelé */
     
-    background-image: url("photos/background.png");
+    background-image: url("photos/store_page_background.png");
     background-repeat: no-repeat;
     background-position: center top;
     background-size: cover;
@@ -92,12 +92,12 @@ header .logo {
     height: 37px;
 
     filter:
-        invert(33%)
-        sepia(28%)
-        saturate(400%)
-        hue-rotate(80deg)
-        brightness(100%)
-        contrast(80%);
+        invert(96%)
+        sepia(10%)
+        saturate(500%)
+        hue-rotate(320deg)
+        brightness(105%)
+        contrast(100%);
 
     transition: transform 0.3s, filter 0.3s;
 }
@@ -111,10 +111,10 @@ header .logo {
    LEÍRÁS
 ======================= */
 .description {
-    color: #836641;
+    color: #9EBACD;
     max-width: 900px;
     padding: 20px;
-    background:linear-gradient(to bottom, #eae5bb, #c5accf);
+    background:linear-gradient(to bottom, #253a47, #0b221e);
     border-radius: 15px;
     margin-bottom: 40px;
     box-shadow: 0 5px 20px rgba(0,0,0,0.5);
@@ -136,22 +136,26 @@ header .logo {
 }
 
 h1, h2 {
-    color: cornsilk;
-    text-shadow: 3px 1px 3px rgb(78, 68, 47);
+    font-size: clamp(20px, 2.5vw, 25px);
+    font-family: "Bungee", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    color: #FFF4E3;
+    text-shadow: 3px 1px 3px #2D6082;
 }
 
 .description h1,
 .description h2,
 .developers h1,
 .developers h2 {
-    color: #4e654c;
-    text-shadow: 3px 1px 3px rgb(172, 150, 102);
+    color: #FFF4E3;
+    text-shadow: 3px 1px 3px #2D6082;
 }
 
 .privacyh1 {
     text-align: center;
     color: #41513e;
-    text-shadow: 2px 1px 5px rgba(0,0,0,0.2);
+    text-shadow: 2px 1px 5px #2D6082;
 }
 
 ul {
@@ -200,16 +204,17 @@ ul {
    FEJLESZTŐK
 ======================= */
 .developers {
-    background: linear-gradient(to bottom, #c8b3d3, #eae5bb);
+    background:linear-gradient(to bottom, #253a47, #0b221e);
     padding: 30px;
     border-radius: 15px;
     max-width: 900px;
     margin-bottom: 50px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    color: #9EBACD;
 }
 
 .dev-logo {
-    width: 250px;
+    width: 180px;
     max-width: 80vw;
     margin-bottom: 15px;
     transition: transform 0.3s;
@@ -230,7 +235,7 @@ ul {
 }
 
 .dev-card img {
-    width: 180px;
+    width: 200px;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 4px 8px rgba(0,0,0,0.2);
@@ -369,7 +374,7 @@ footer {
 /* HERO PANEL */
 .hero-demo {
   position: relative;
-  background: linear-gradient(180deg,  #f9cb81 0%,  #b36017 100%);
+  background: linear-gradient(180deg,  #343522 0%,  #29484d 100%);
   padding: 60px 20px;
   border-radius: 25px;
   margin-bottom: 50px;
@@ -412,10 +417,12 @@ footer {
 }
 
 .hero-text h2 {
-  color: #fffce1;
-  font-size: 2.5rem;
-  margin-bottom: 15px;
-  font-family: 'Bubblegum Sans', cursive;
+    color: #fffce1;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-family: "Bungee", sans-serif;
+    font-weight: 200;
+    font-style: normal;
 }
 
 .hero-text p {
